@@ -28,7 +28,7 @@ The script is organized into four distinct modules to ensure maintainability:
 | **Module 3: Logic** | Handles the core booking workflow, including seat selection and collision detection. |
 | **Module 4: File Saving** | Manages the generation of unique Ticket IDs and file I/O operations. |
 
-Export to Sheets
+
 
 * * * * *
 
